@@ -6,7 +6,7 @@
   <description>Daily chronological stories through European and North American history, one year at a time.</description>
   <language>en-us</language>
   <atom:link href="https://CptLandon78.github.io/daily-history-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 11 Dec 2026 18:25:00 -0700</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 18:33:54 -0700</lastBuildDate>
   <itunes:author>History Bot</itunes:author>
   <itunes:summary>Daily chronological stories through European and North American history, one year at a time.</itunes:summary>
   <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,18 @@
   <image><url>https://CptLandon78.github.io/daily-history-podcast/cover.jpg</url><title>Daily History: 1400–1815</title><link>https://CptLandon78.github.io/daily-history-podcast/</link></image>
   <itunes:category text="History"/>
   <itunes:owner><itunes:name>History Bot</itunes:name></itunes:owner>
+  <item>
+    <title>1410 — Grunwald: The Day the White Mantles Fell</title>
+    <link>https://CptLandon78.github.io/daily-history-podcast/</link>
+    <guid isPermaLink="false">daily-history-1410</guid>
+    <pubDate>Sat, 12 Dec 2026 18:33:54 -0700</pubDate>
+    <description>Poland and Lithuania shatter the Teutonic Knights at Grunwald, Aragon's royal line dies out, John XXIII becomes pope, the Armagnacs are born, and the last ship leaves Norse Greenland.</description>
+    <itunes:summary>Poland and Lithuania shatter the Teutonic Knights at Grunwald, Aragon's royal line dies out, John XXIII becomes pope, the Armagnacs are born, and the last ship leaves Norse Greenland.</itunes:summary>
+    <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1410.mp3" length="4550313" type="audio/mpeg"/>
+    <itunes:duration>00:15:10</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
     <title>1409 — Three Popes and the Fall of Harlech</title>
     <link>https://CptLandon78.github.io/daily-history-podcast/</link>
