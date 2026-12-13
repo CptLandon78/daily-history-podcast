@@ -111,5 +111,41 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>1402 — The Year of the Comet: Bryn Glas, Homildon Hill, and the Prisoners Who Broke a King</title>
+    <link>https://CptLandon78.github.io/daily-history-podcast/</link>
+    <guid isPermaLink="false">daily-history-1402</guid>
+    <pubDate>Fri, 04 Dec 2026 18:25:00 -0700</pubDate>
+    <description>The 1402 comet, the death of David, Duke of Rothesay at Falkland in Albany's custody, Glyndŵr's capture of Reginald Grey, the Welsh victory at Bryn Glas and capture of Edmund Mortimer, Henry IV's storm-wrecked Welsh campaign, Hotspur's longbow victory over Douglas at Homildon Hill, Timur's capture of Bayezid at Ankara as a distant echo, and Henry's quarrel with the Percys over prisoners that set up 1403.</description>
+    <itunes:summary>The 1402 comet, the death of David, Duke of Rothesay at Falkland in Albany's custody, Glyndŵr's capture of Reginald Grey, the Welsh victory at Bryn Glas and capture of Edmund Mortimer, Henry IV's storm-wrecked Welsh campaign, Hotspur's longbow victory over Douglas at Homildon Hill, Timur's capture of Bayezid at Ankara as a distant echo, and Henry's quarrel with the Percys over prisoners that set up 1403.</itunes:summary>
+    <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1402.mp3" length="3740476" type="audio/mpeg"/>
+    <itunes:duration>00:12:28</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>1401 — Good Friday at Conwy: The Year Wales Caught Fire</title>
+    <link>https://CptLandon78.github.io/daily-history-podcast/</link>
+    <guid isPermaLink="false">daily-history-1401</guid>
+    <pubDate>Thu, 03 Dec 2026 18:25:00 -0700</pubDate>
+    <description>The Tudur brothers seize Conwy Castle on Good Friday 1401, Glyndŵr's victory at Mynydd Hyddgen, the burning of William Sawtrey under De heretico comburendo, Henry IV's brutal autumn march to Strata Florida and the execution of Llywelyn ap Gruffudd Fychan, Queen Isabella's return to France, and Glyndŵr's letters to Scotland and Ireland.</description>
+    <itunes:summary>The Tudur brothers seize Conwy Castle on Good Friday 1401, Glyndŵr's victory at Mynydd Hyddgen, the burning of William Sawtrey under De heretico comburendo, Henry IV's brutal autumn march to Strata Florida and the execution of Llywelyn ap Gruffudd Fychan, Queen Isabella's return to France, and Glyndŵr's letters to Scotland and Ireland.</itunes:summary>
+    <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1401.mp3" length="3491201" type="audio/mpeg"/>
+    <itunes:duration>00:11:38</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>1400 — The Last King to March North: Henry IV, Scotland, and the Crisis of 1400</title>
+    <link>https://CptLandon78.github.io/daily-history-podcast/</link>
+    <guid isPermaLink="false">daily-history-1400</guid>
+    <pubDate>Wed, 02 Dec 2026 18:25:00 -0700</pubDate>
+    <description>Henry IV's fragile usurpation after Richard II's death at Pontefract, George Dunbar's defection, Henry's failed August 1400 invasion of Scotland against the Duke of Rothesay's Fabian defense at Edinburgh, and the outbreak of Owain Glyndŵr's revolt in Wales that September.</description>
+    <itunes:summary>Henry IV's fragile usurpation after Richard II's death at Pontefract, George Dunbar's defection, Henry's failed August 1400 invasion of Scotland against the Duke of Rothesay's Fabian defense at Edinburgh, and the outbreak of Owain Glyndŵr's revolt in Wales that September.</itunes:summary>
+    <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1400.mp3" length="4241345" type="audio/mpeg"/>
+    <itunes:duration>00:14:08</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>

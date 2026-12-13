@@ -1,5 +1,35 @@
 [
   {
+    "slug": "1400",
+    "year": 1400,
+    "title": "1400 — The Last King to March North: Henry IV, Scotland, and the Crisis of 1400",
+    "summary": "Henry IV's fragile usurpation after Richard II's death at Pontefract, George Dunbar's defection, Henry's failed August 1400 invasion of Scotland against the Duke of Rothesay's Fabian defense at Edinburgh, and the outbreak of Owain Glyndŵr's revolt in Wales that September.",
+    "pub_date": "2026-12-02T18:25:00-07:00",
+    "bytes": 4241345,
+    "duration_sec": 848.18,
+    "guid": "daily-history-1400"
+  },
+  {
+    "slug": "1401",
+    "year": 1401,
+    "title": "1401 — Good Friday at Conwy: The Year Wales Caught Fire",
+    "summary": "The Tudur brothers seize Conwy Castle on Good Friday 1401, Glyndŵr's victory at Mynydd Hyddgen, the burning of William Sawtrey under De heretico comburendo, Henry IV's brutal autumn march to Strata Florida and the execution of Llywelyn ap Gruffudd Fychan, Queen Isabella's return to France, and Glyndŵr's letters to Scotland and Ireland.",
+    "pub_date": "2026-12-03T18:25:00-07:00",
+    "bytes": 3491201,
+    "duration_sec": 698.16,
+    "guid": "daily-history-1401"
+  },
+  {
+    "slug": "1402",
+    "year": 1402,
+    "title": "1402 — The Year of the Comet: Bryn Glas, Homildon Hill, and the Prisoners Who Broke a King",
+    "summary": "The 1402 comet, the death of David, Duke of Rothesay at Falkland in Albany's custody, Glyndŵr's capture of Reginald Grey, the Welsh victory at Bryn Glas and capture of Edmund Mortimer, Henry IV's storm-wrecked Welsh campaign, Hotspur's longbow victory over Douglas at Homildon Hill, Timur's capture of Bayezid at Ankara as a distant echo, and Henry's quarrel with the Percys over prisoners that set up 1403.",
+    "pub_date": "2026-12-04T18:25:00-07:00",
+    "bytes": 3740476,
+    "duration_sec": 748.01,
+    "guid": "daily-history-1402"
+  },
+  {
     "slug": "1403",
     "year": 1403,
     "title": "1403 — Shrewsbury: The Day Hotspur Fell",
