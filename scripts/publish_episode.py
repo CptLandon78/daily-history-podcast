@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish one Daily History episode: text -> Thomas TTS -> MP3 -> episodes.json -> feed.xml (-> git push).
+"""Publish one Daily History episode: text -> Ryan TTS (enhanced renderer) -> MP3 -> episodes.json -> feed.xml (-> git push).
 
 Examples
   # from a markdown story (headers/bold/etc. are stripped automatically)
@@ -19,7 +19,9 @@ from xml.sax.saxutils import escape
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE_URL = "https://CptLandon78.github.io/daily-history-podcast/"
 EDGE_TTS = "/workspace/voice-samples-env/bin/edge-tts"
-VOICE, RATE, PITCH = "en-GB-ThomasNeural", "-8%", "-3Hz"
+VOICE, RATE, PITCH = "en-GB-ThomasNeural", "-8%", "-3Hz"  # legacy renderer only (--legacy)
+# Enhanced renderer (default since 2026-12-13): paragraph-by-paragraph, no pitch shift
+ENH_VOICE, ENH_RATE, ENH_BITRATE = "en-GB-RyanNeural", "-5%", "64k"
 PHX = dt.timezone(dt.timedelta(hours=-7))  # America/Phoenix, no DST
 
 CHANNEL = {
@@ -113,7 +115,17 @@ def markdown_to_spoken(md, year=None):
     text = re.sub(r"\n{3,}", "\n\n", text).strip()
     # spoken opening: "Fourteen oh three. Shrewsbury: The Day Hotspur Fell."
     opening = ""
-    if title_line:
+    # Don't prepend "Fourteen ten. Title." if the story already opens with the year in words.
+    body_starts_with_year = False
+    if year or title_line:
+        ym = re.match(r"^(\d{4})", title_line or "")
+        yy = int(ym.group(1)) if ym else year
+        if yy:
+            yw = year_words(yy)
+            alts = {yw, yw.replace(" oh ", " hundred and "), yw.replace(" hundred", " hundred and")}
+            first = text.lstrip().lower()
+            body_starts_with_year = any(re.match(re.escape(a.lower()) + r"\b", first) for a in alts)
+    if title_line and not body_starts_with_year:
         m = re.match(r"^(\d{4})\s*[:\u2014\u2013-]+\s*(.+)$", title_line)
         if m:
             y, ttl = int(m.group(1)), m.group(2)
@@ -213,7 +225,17 @@ def main():
     g.add_argument("--spoken-file", help="pre-cleaned plain spoken text (used as-is)")
     ap.add_argument("--rebuild-feed", action="store_true", help="only regenerate feed.xml from episodes.json")
     ap.add_argument("--push", action="store_true", help="git add/commit/pull --rebase/push")
+    ap.add_argument("--legacy", action="store_true", help="use the old whole-block Thomas renderer (-8 percent, -3Hz, 40 kbps)")
+    ap.add_argument("--voice", help="override TTS voice (enhanced default: " + ENH_VOICE + ")")
+    ap.add_argument("--rate", help="override TTS rate (enhanced default: " + ENH_RATE.replace("%", " percent") + ")")
+    ap.add_argument("--bitrate", help="override MP3 bitrate (enhanced default: " + ENH_BITRATE + ")")
+    ap.add_argument("--repo", help="write episodes/, episodes.json and feed.xml here instead of this repo (testing)")
     a = ap.parse_args()
+
+    global REPO
+    if a.repo:
+        REPO = os.path.abspath(a.repo)
+        os.makedirs(os.path.join(REPO, "episodes"), exist_ok=True)
 
     eps = load_eps()
     if a.rebuild_feed and not (a.text_file or a.spoken_file):
@@ -238,7 +260,18 @@ def main():
         if pub.tzinfo is None: pub = pub.replace(tzinfo=PHX)
         full_title = "%d \u2014 %s" % (a.year, a.title)
         out = os.path.join(REPO, "episodes", slug + ".mp3")
-        synthesize(spoken, out, {"title": full_title, "artist": CHANNEL["author"], "album": CHANNEL["title"], "genre": "Podcast", "date": str(pub.year)})
+        tags = {"title": full_title, "artist": CHANNEL["author"], "album": CHANNEL["title"], "genre": "Podcast", "date": str(pub.year)}
+        if a.legacy:
+            synthesize(spoken, out, tags)
+        else:
+            import render_enhanced as rx
+            if a.text_file:
+                segs = rx.segments_from_markdown(md, a.year)
+            else:
+                segs = rx.segments_from_spoken(spoken, raw_text=open(a.spoken_file, encoding="utf-8").read())
+            info = rx.render(segs, out, voice=a.voice or ENH_VOICE, rate=a.rate or ENH_RATE,
+                             bitrate=a.bitrate or ENH_BITRATE, tags=tags)
+            print("rendered %d paragraphs (%d major breaks) with %s" % (info["paragraphs_used"], info["major_breaks"], a.voice or ENH_VOICE))
         size, dur = probe(out)
         rec = {"slug": slug, "year": a.year, "title": full_title, "summary": a.summary or a.title,
                "pub_date": pub.isoformat(), "bytes": size, "duration_sec": round(dur, 2), "guid": "daily-history-" + slug}
