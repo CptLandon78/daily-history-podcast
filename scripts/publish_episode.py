@@ -14,6 +14,7 @@ Examples
   python3 scripts/publish_episode.py --rebuild-feed
 """
 import argparse, datetime as dt, email.utils, json, os, re, subprocess, sys, tempfile
+import collections
 from xml.sax.saxutils import escape
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -161,6 +162,72 @@ def probe(path):
 def hms(sec):
     sec = int(round(sec)); return "%02d:%02d:%02d" % (sec // 3600, sec % 3600 // 60, sec % 60)
 
+# ---------- covers (regions line) ----------
+TIMELINE_EVENTS = "/cursor/stores/store-ac006938-79b5-4031-ad4b-bf0582d2e00e/timeline/events.json"
+COVERS_FRIENDLY = {
+    "Poland-Lithuania": "Poland & Lithuania", "Teutonic Order": "Prussia", "Muscovy & the Steppe": "Muscovy",
+    "Ottomans & Byzantium": "Byzantium & the Ottomans", "Atlantic & Greenland": "Greenland",
+    "Holy Roman Empire": "Germany", "Iberia": "Spain & Portugal", "Low Countries": "the Low Countries",
+}
+COVERS_MERGE = {"Papacy": "Italy"}   # the papacy is shown as Italy
+COVERS_DROP = {"Europe-wide"}       # not a place
+COVERS_MAX = 7
+
+def parse_covers(s):
+    """'Scotland, England, France' -> ['Scotland', 'England', 'France'] (deduplicated, order kept)."""
+    out = []
+    for part in re.split(r"[,;]", s or ""):
+        part = part.strip()
+        if part and part not in out: out.append(part)
+    return out
+
+def derive_covers(slug, year=None, path=TIMELINE_EVENTS):
+    """Regions for an episode from the timeline events.json: headline event's regions first, then by
+    event count (ties: primary-region count, then first appearance). Returns None if unavailable."""
+    try:
+        d = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        return None
+    eps = {str(e.get("slug")): e for e in d.get("episodes", [])}
+    ep = eps.get(str(slug))
+    if ep is None and year is not None:
+        ep = next((e for e in d.get("episodes", []) if e.get("year") == year), None)
+    if ep is None:
+        return None
+    evs = [e for e in d.get("events", []) if e.get("year") == ep.get("year")]
+    if not evs:
+        return None
+    def norm(r):
+        r = COVERS_MERGE.get(r, r)
+        return None if r in COVERS_DROP else r
+    cnt, prim, first = collections.Counter(), collections.Counter(), {}
+    for i, e in enumerate(evs):
+        seen = set()
+        for j, r in enumerate(e.get("regions", [])):
+            r = norm(r)
+            if not r or r in seen: continue
+            seen.add(r); cnt[r] += 1; first.setdefault(r, i)
+            if j == 0: prim[r] += 1
+    head = []
+    for e in evs:
+        if e.get("id") == ep.get("headline_event"):
+            for r in e.get("regions", []):
+                r = norm(r)
+                if r and r not in head: head.append(r)
+    rest = sorted([r for r in cnt if r not in head], key=lambda r: (-cnt[r], -prim[r], first[r]))
+    order = (head + rest)[:COVERS_MAX]
+    return [COVERS_FRIENDLY.get(r, r) for r in order] or None
+
+def covers_line(e):
+    c = e.get("covers")
+    return "Covers: %s." % ", ".join(c) if c else ""
+
+def cdata(s):
+    return "<![CDATA[%s]]>" % s.replace("]]>", "]]]]><![CDATA[>")
+
+def html_escape(s):
+    return escape(s, {'"': "&quot;"})
+
 # ---------- feed ----------
 def build_feed(episodes):
     eps = sorted(episodes, key=lambda e: e["pub_date"], reverse=True)
@@ -191,8 +258,15 @@ def build_feed(episodes):
         a("    <link>%s</link>" % BASE_URL)
         a('    <guid isPermaLink="false">%s</guid>' % escape(e["guid"]))
         a("    <pubDate>%s</pubDate>" % email.utils.format_datetime(dt.datetime.fromisoformat(e["pub_date"])))
-        a("    <description>%s</description>" % escape(e["summary"]))
-        a("    <itunes:summary>%s</itunes:summary>" % escape(e["summary"]))
+        cl = covers_line(e)
+        if cl:
+            # HTML in CDATA: a paragraph break renders reliably in Apple Podcasts / Overcast / Pocket Casts
+            a("    <description>%s</description>" % cdata("<p>%s</p><p>%s</p>" % (html_escape(cl), html_escape(e["summary"]))))
+            a("    <itunes:summary>%s</itunes:summary>" % escape(cl + "\n\n" + e["summary"]))
+            a("    <itunes:subtitle>%s</itunes:subtitle>" % escape(cl))
+        else:
+            a("    <description>%s</description>" % escape(e["summary"]))
+            a("    <itunes:summary>%s</itunes:summary>" % escape(e["summary"]))
         a('    <enclosure url="%s" length="%d" type="audio/mpeg"/>' % (url, e["bytes"]))
         a("    <itunes:duration>%s</itunes:duration>" % hms(e["duration_sec"]))
         a("    <itunes:explicit>false</itunes:explicit>")
@@ -229,6 +303,9 @@ def main():
     ap.add_argument("--voice", help="override TTS voice (enhanced default: " + ENH_VOICE + ")")
     ap.add_argument("--rate", help="override TTS rate (enhanced default: " + ENH_RATE.replace("%", " percent") + ")")
     ap.add_argument("--bitrate", help="override MP3 bitrate (enhanced default: " + ENH_BITRATE + ")")
+    ap.add_argument("--covers", help="comma-separated regions this episode covers, e.g. \"Scotland, England, France\" (optional; otherwise derived from the timeline events.json)")
+    ap.add_argument("--backfill-covers", action="store_true", help="fill covers for existing episodes.json entries that lack it, from the timeline (no audio changes)")
+    ap.add_argument("--force-covers", action="store_true", help="with --backfill-covers: recompute covers even where already set")
     ap.add_argument("--repo", help="write episodes/, episodes.json and feed.xml here instead of this repo (testing)")
     a = ap.parse_args()
 
@@ -238,7 +315,14 @@ def main():
         os.makedirs(os.path.join(REPO, "episodes"), exist_ok=True)
 
     eps = load_eps()
-    if a.rebuild_feed and not (a.text_file or a.spoken_file):
+    if a.backfill_covers:
+        for e in eps:
+            if e.get("covers") and not a.force_covers: continue
+            c = derive_covers(e["slug"], e.get("year"))
+            if c: e["covers"] = c
+            print("%s: %s" % (e["slug"], covers_line(e) or "(no covers)"))
+        save_eps_and_feed(eps)
+    elif a.rebuild_feed and not (a.text_file or a.spoken_file):
         save_eps_and_feed(eps)
     else:
         if not (a.year and (a.text_file or a.spoken_file)):
@@ -275,6 +359,12 @@ def main():
         size, dur = probe(out)
         rec = {"slug": slug, "year": a.year, "title": full_title, "summary": a.summary or a.title,
                "pub_date": pub.isoformat(), "bytes": size, "duration_sec": round(dur, 2), "guid": "daily-history-" + slug}
+        prev = next((e for e in eps if e["slug"] == slug), None)
+        covers = parse_covers(a.covers) if a.covers else None
+        if not covers: covers = derive_covers(slug, a.year)
+        if not covers and prev: covers = prev.get("covers")
+        if covers: rec["covers"] = covers
+        print("covers: %s" % (covers_line(rec) or "(none)"))
         eps = [e for e in eps if e["slug"] != slug] + [rec]
         save_eps_and_feed(eps)
         print("episode %s: %d bytes, %s" % (slug, size, hms(dur)))

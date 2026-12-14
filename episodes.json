@@ -7,7 +7,16 @@
     "pub_date": "2026-12-02T18:25:00-07:00",
     "bytes": 4241345,
     "duration_sec": 848.18,
-    "guid": "daily-history-1400"
+    "guid": "daily-history-1400",
+    "covers": [
+      "Scotland",
+      "England",
+      "France",
+      "Byzantium & the Ottomans",
+      "Germany",
+      "Wales",
+      "Ireland"
+    ]
   },
   {
     "slug": "1401",
@@ -17,7 +26,16 @@
     "pub_date": "2026-12-03T18:25:00-07:00",
     "bytes": 3491201,
     "duration_sec": 698.16,
-    "guid": "daily-history-1401"
+    "guid": "daily-history-1401",
+    "covers": [
+      "Wales",
+      "England",
+      "Italy",
+      "Ireland",
+      "Poland & Lithuania",
+      "France",
+      "Central Asia & China"
+    ]
   },
   {
     "slug": "1402",
@@ -27,7 +45,16 @@
     "pub_date": "2026-12-04T18:25:00-07:00",
     "bytes": 3740476,
     "duration_sec": 748.01,
-    "guid": "daily-history-1402"
+    "guid": "daily-history-1402",
+    "covers": [
+      "Wales",
+      "England",
+      "Scotland",
+      "Bohemia",
+      "Greenland",
+      "Byzantium & the Ottomans",
+      "Italy"
+    ]
   },
   {
     "slug": "1403",
@@ -37,7 +64,16 @@
     "pub_date": "2026-12-05T18:25:00-07:00",
     "bytes": 5498545,
     "duration_sec": 1099.63,
-    "guid": "daily-history-1403"
+    "guid": "daily-history-1403",
+    "covers": [
+      "England",
+      "France",
+      "Wales",
+      "Italy",
+      "Byzantium & the Ottomans",
+      "Bohemia",
+      "Spain & Portugal"
+    ]
   },
   {
     "slug": "1404",
@@ -47,7 +83,16 @@
     "pub_date": "2026-12-06T18:25:00-07:00",
     "bytes": 5073147,
     "duration_sec": 1014.55,
-    "guid": "daily-history-1404"
+    "guid": "daily-history-1404",
+    "covers": [
+      "Wales",
+      "France",
+      "England",
+      "Poland & Lithuania",
+      "Scotland",
+      "Central Asia & China",
+      "Italy"
+    ]
   },
   {
     "slug": "1405",
@@ -57,7 +102,16 @@
     "pub_date": "2026-12-07T18:25:00-07:00",
     "bytes": 4792741,
     "duration_sec": 958.46,
-    "guid": "daily-history-1405"
+    "guid": "daily-history-1405",
+    "covers": [
+      "England",
+      "Wales",
+      "Scotland",
+      "France",
+      "Central Asia & China",
+      "Ireland",
+      "Italy"
+    ]
   },
   {
     "slug": "1406",
@@ -67,7 +121,16 @@
     "pub_date": "2026-12-08T18:25:00-07:00",
     "bytes": 5133894,
     "duration_sec": 1026.7,
-    "guid": "daily-history-1406"
+    "guid": "daily-history-1406",
+    "covers": [
+      "Scotland",
+      "England",
+      "France",
+      "Italy",
+      "Egypt & North Africa",
+      "Wales",
+      "Spain & Portugal"
+    ]
   },
   {
     "slug": "1407",
@@ -77,7 +140,16 @@
     "pub_date": "2026-12-09T18:25:00-07:00",
     "bytes": 4053388,
     "duration_sec": 810.6,
-    "guid": "daily-history-1407"
+    "guid": "daily-history-1407",
+    "covers": [
+      "France",
+      "England",
+      "Italy",
+      "Scotland",
+      "Prussia",
+      "Wales",
+      "Ireland"
+    ]
   },
   {
     "slug": "1408",
@@ -87,7 +159,16 @@
     "pub_date": "2026-12-10T18:25:00-07:00",
     "bytes": 4455524,
     "duration_sec": 891.02,
-    "guid": "daily-history-1408"
+    "guid": "daily-history-1408",
+    "covers": [
+      "England",
+      "Scotland",
+      "France",
+      "Italy",
+      "Bohemia",
+      "Ireland",
+      "Greenland"
+    ]
   },
   {
     "slug": "1409",
@@ -97,7 +178,16 @@
     "pub_date": "2026-12-11T18:25:00-07:00",
     "bytes": 4578748,
     "duration_sec": 915.67,
-    "guid": "daily-history-1409"
+    "guid": "daily-history-1409",
+    "covers": [
+      "Wales",
+      "England",
+      "France",
+      "Italy",
+      "Muscovy",
+      "Bohemia",
+      "Ireland"
+    ]
   },
   {
     "slug": "1410",
@@ -107,7 +197,16 @@
     "pub_date": "2026-12-12T18:33:54-07:00",
     "bytes": 4550313,
     "duration_sec": 909.98,
-    "guid": "daily-history-1410"
+    "guid": "daily-history-1410",
+    "covers": [
+      "Poland & Lithuania",
+      "Prussia",
+      "Spain & Portugal",
+      "Bohemia",
+      "France",
+      "England",
+      "Italy"
+    ]
   },
   {
     "slug": "1411",
@@ -117,6 +216,15 @@
     "pub_date": "2026-12-13T18:32:41-07:00",
     "bytes": 7039311,
     "duration_sec": 879.86,
-    "guid": "daily-history-1411"
+    "guid": "daily-history-1411",
+    "covers": [
+      "Scotland",
+      "France",
+      "Italy",
+      "England",
+      "Hungary",
+      "the Low Countries",
+      "Ireland"
+    ]
   }
 ]
