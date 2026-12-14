@@ -108,5 +108,15 @@
     "bytes": 4550313,
     "duration_sec": 909.98,
     "guid": "daily-history-1410"
+  },
+  {
+    "slug": "1411",
+    "year": 1411,
+    "title": "1411 — Red Harlaw: The Lord of the Isles Marches East",
+    "summary": "Donald of the Isles fights the Earl of Mar to a bloody standstill at Red Harlaw, Henry IV ousts Prince Henry's council, English archers help Burgundy at Saint-Cloud, Sigismund becomes King of the Romans, and Portugal makes peace with Castile.",
+    "pub_date": "2026-12-13T18:32:41-07:00",
+    "bytes": 7039311,
+    "duration_sec": 879.86,
+    "guid": "daily-history-1411"
   }
 ]
