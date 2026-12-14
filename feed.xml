@@ -11,8 +11,8 @@
   <itunes:summary>Daily chronological stories through European and North American history, one year at a time.</itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
-  <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover.jpg"/>
-  <image><url>https://CptLandon78.github.io/daily-history-podcast/cover.jpg</url><title>Daily History: 1400–1815</title><link>https://CptLandon78.github.io/daily-history-podcast/</link></image>
+  <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
+  <image><url>https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg</url><title>Daily History: 1400–1815</title><link>https://CptLandon78.github.io/daily-history-podcast/</link></image>
   <itunes:category text="History"/>
   <itunes:owner><itunes:name>History Bot</itunes:name></itunes:owner>
   <item>
@@ -27,6 +27,7 @@ Donald of the Isles fights the Earl of Mar to a bloody standstill at Red Harlaw,
     <itunes:subtitle>Covers: Scotland, France, Italy, England, Hungary, the Low Countries, Ireland.</itunes:subtitle>
     <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1411.mp3" length="7039311" type="audio/mpeg"/>
     <itunes:duration>00:14:40</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
@@ -42,6 +43,7 @@ Poland and Lithuania shatter the Teutonic Knights at Grunwald, Aragon's royal li
     <itunes:subtitle>Covers: Poland &amp; Lithuania, Prussia, Spain &amp; Portugal, Bohemia, France, England, Italy.</itunes:subtitle>
     <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1410.mp3" length="4550313" type="audio/mpeg"/>
     <itunes:duration>00:15:10</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
@@ -57,6 +59,7 @@ Harlech falls (c. Feb), Edmund Mortimer dies in the siege, Margaret Hanmer, Catr
     <itunes:subtitle>Covers: Wales, England, France, Italy, Muscovy, Bohemia, Ireland.</itunes:subtitle>
     <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1409.mp3" length="4578748" type="audio/mpeg"/>
     <itunes:duration>00:15:16</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
@@ -72,6 +75,7 @@ The great frost; Northumberland and Bardolf's last rising, killed by Sheriff Tho
     <itunes:subtitle>Covers: England, Scotland, France, Italy, Bohemia, Ireland, Greenland.</itunes:subtitle>
     <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1408.mp3" length="4455524" type="audio/mpeg"/>
     <itunes:duration>00:14:51</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
@@ -87,6 +91,7 @@ Assassination of Louis of Orléans in Paris (23 Nov) by Raoul d'Anquetonville's 
     <itunes:subtitle>Covers: France, England, Italy, Scotland, Prussia, Wales, Ireland.</itunes:subtitle>
     <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1407.mp3" length="4053388" type="audio/mpeg"/>
     <itunes:duration>00:13:31</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
@@ -102,6 +107,7 @@ Fleming killed at Long Hermiston Moor; Prince James on the Bass Rock, captured a
     <itunes:subtitle>Covers: Scotland, England, France, Italy, Egypt &amp; North Africa, Wales, Spain &amp; Portugal.</itunes:subtitle>
     <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1406.mp3" length="5133894" type="audio/mpeg"/>
     <itunes:duration>00:17:07</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
@@ -117,6 +123,7 @@ Tripartite Indenture at Bangor; English wins at Grosmont and Pwll Melyn (Tudur k
     <itunes:subtitle>Covers: England, Wales, Scotland, France, Central Asia &amp; China, Ireland, Italy.</itunes:subtitle>
     <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1405.mp3" length="4792741" type="audio/mpeg"/>
     <itunes:duration>00:15:58</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
@@ -132,6 +139,7 @@ Glyndŵr takes Harlech and Aberystwyth, is proclaimed Prince at Machynlleth, and
     <itunes:subtitle>Covers: Wales, France, England, Poland &amp; Lithuania, Scotland, Central Asia &amp; China, Italy.</itunes:subtitle>
     <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1404.mp3" length="5073147" type="audio/mpeg"/>
     <itunes:duration>00:16:55</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
@@ -147,6 +155,7 @@ Henry IV marries Joan of Navarre; Mortimer weds Glyndŵr's daughter; Hotspur's C
     <itunes:subtitle>Covers: England, France, Wales, Italy, Byzantium &amp; the Ottomans, Bohemia, Spain &amp; Portugal.</itunes:subtitle>
     <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1403.mp3" length="5498545" type="audio/mpeg"/>
     <itunes:duration>00:18:20</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
@@ -162,6 +171,7 @@ The 1402 comet, the death of David, Duke of Rothesay at Falkland in Albany's cus
     <itunes:subtitle>Covers: Wales, England, Scotland, Bohemia, Greenland, Byzantium &amp; the Ottomans, Italy.</itunes:subtitle>
     <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1402.mp3" length="3740476" type="audio/mpeg"/>
     <itunes:duration>00:12:28</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
@@ -177,6 +187,7 @@ The Tudur brothers seize Conwy Castle on Good Friday 1401, Glyndŵr's victory at
     <itunes:subtitle>Covers: Wales, England, Italy, Ireland, Poland &amp; Lithuania, France, Central Asia &amp; China.</itunes:subtitle>
     <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1401.mp3" length="3491201" type="audio/mpeg"/>
     <itunes:duration>00:11:38</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
@@ -192,6 +203,7 @@ Henry IV's fragile usurpation after Richard II's death at Pontefract, George Dun
     <itunes:subtitle>Covers: Scotland, England, France, Byzantium &amp; the Ottomans, Germany, Wales, Ireland.</itunes:subtitle>
     <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1400.mp3" length="4241345" type="audio/mpeg"/>
     <itunes:duration>00:14:08</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
   </item>

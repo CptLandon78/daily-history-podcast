@@ -247,8 +247,8 @@ def build_feed(episodes):
     a("  <itunes:summary>%s</itunes:summary>" % escape(CHANNEL["description"]))
     a("  <itunes:explicit>false</itunes:explicit>")
     a("  <itunes:type>episodic</itunes:type>")
-    a('  <itunes:image href="%scover.jpg"/>' % BASE_URL)
-    a("  <image><url>%scover.jpg</url><title>%s</title><link>%s</link></image>" % (BASE_URL, escape(CHANNEL["title"]), BASE_URL))
+    a('  <itunes:image href="%scover-v2.jpg"/>' % BASE_URL)
+    a("  <image><url>%scover-v2.jpg</url><title>%s</title><link>%s</link></image>" % (BASE_URL, escape(CHANNEL["title"]), BASE_URL))
     a('  <itunes:category text="History"/>')
     a("  <itunes:owner><itunes:name>%s</itunes:name></itunes:owner>" % escape(CHANNEL["author"]))
     for e in eps:
@@ -269,6 +269,7 @@ def build_feed(episodes):
             a("    <itunes:summary>%s</itunes:summary>" % escape(e["summary"]))
         a('    <enclosure url="%s" length="%d" type="audio/mpeg"/>' % (url, e["bytes"]))
         a("    <itunes:duration>%s</itunes:duration>" % hms(e["duration_sec"]))
+        a('    <itunes:image href="%scover-v2.jpg"/>' % BASE_URL)
         a("    <itunes:explicit>false</itunes:explicit>")
         a("    <itunes:episodeType>full</itunes:episodeType>")
         a("  </item>")
