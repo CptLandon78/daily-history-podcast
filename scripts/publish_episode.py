@@ -27,7 +27,7 @@ PHX = dt.timezone(dt.timedelta(hours=-7))  # America/Phoenix, no DST
 
 CHANNEL = {
     "title": "Daily History: 1400\u20131815",
-    "author": "History Bot",
+    "author": "Landon",
     "description": "Daily chronological stories through European and North American history, one year at a time.",
     "language": "en-us",
 }

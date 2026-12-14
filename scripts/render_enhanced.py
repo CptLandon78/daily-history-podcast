@@ -189,7 +189,7 @@ def render(segs, out_mp3, voice="en-GB-ThomasNeural", rate="-5%", para_gap=0.7, 
     sh(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(work, "list.txt"), "-c", "copy", joined])
     os.makedirs(os.path.dirname(os.path.abspath(out_mp3)), exist_ok=True)
     master(joined, out_mp3, bitrate, fade_out=fade_out if cut else None,
-           tags=tags or {"artist": "History Bot", "album": pe.CHANNEL["title"]})
+           tags=tags or {"artist": "Landon", "album": pe.CHANNEL["title"]})
     if not keep_work: shutil.rmtree(work, ignore_errors=True)
     return {"paragraphs_total": len(segs), "paragraphs_used": n, "cut_for_sample": cut,
             "major_breaks": sum(1 for s in segs[:n] if s[1])}
