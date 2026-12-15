@@ -226,5 +226,24 @@
       "the Low Countries",
       "Ireland"
     ]
+  },
+  {
+    "slug": "1412",
+    "year": 1412,
+    "title": "1412 — The Treaty of Bourges: England Takes Sides in France",
+    "summary": "England sells its sword to the Armagnacs and Clarence's army raids France, Aragon chooses Ferdinand at Caspe, Prince Henry clears his name, Joan of Arc is born, and Prague's indulgence riots make the first Hussite martyrs.",
+    "pub_date": "2026-12-14T18:35:32-07:00",
+    "bytes": 7262608,
+    "duration_sec": 907.78,
+    "guid": "daily-history-1412",
+    "covers": [
+      "France",
+      "England",
+      "Spain & Portugal",
+      "Scotland",
+      "Bohemia",
+      "Italy",
+      "Ireland"
+    ]
   }
 ]

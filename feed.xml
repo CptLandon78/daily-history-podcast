@@ -6,7 +6,7 @@
   <description>Daily chronological stories through European and North American history, one year at a time.</description>
   <language>en-us</language>
   <atom:link href="https://CptLandon78.github.io/daily-history-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 13 Dec 2026 18:32:41 -0700</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 18:35:32 -0700</lastBuildDate>
   <itunes:author>Landon</itunes:author>
   <itunes:summary>Daily chronological stories through European and North American history, one year at a time.</itunes:summary>
   <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,22 @@
   <image><url>https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg</url><title>Daily History: 1400–1815</title><link>https://CptLandon78.github.io/daily-history-podcast/</link></image>
   <itunes:category text="History"/>
   <itunes:owner><itunes:name>Landon</itunes:name></itunes:owner>
+  <item>
+    <title>1412 — The Treaty of Bourges: England Takes Sides in France</title>
+    <link>https://CptLandon78.github.io/daily-history-podcast/</link>
+    <guid isPermaLink="false">daily-history-1412</guid>
+    <pubDate>Mon, 14 Dec 2026 18:35:32 -0700</pubDate>
+    <description><![CDATA[<p>Covers: France, England, Spain &amp; Portugal, Scotland, Bohemia, Italy, Ireland.</p><p>England sells its sword to the Armagnacs and Clarence's army raids France, Aragon chooses Ferdinand at Caspe, Prince Henry clears his name, Joan of Arc is born, and Prague's indulgence riots make the first Hussite martyrs.</p>]]></description>
+    <itunes:summary>Covers: France, England, Spain &amp; Portugal, Scotland, Bohemia, Italy, Ireland.
+
+England sells its sword to the Armagnacs and Clarence's army raids France, Aragon chooses Ferdinand at Caspe, Prince Henry clears his name, Joan of Arc is born, and Prague's indulgence riots make the first Hussite martyrs.</itunes:summary>
+    <itunes:subtitle>Covers: France, England, Spain &amp; Portugal, Scotland, Bohemia, Italy, Ireland.</itunes:subtitle>
+    <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1412.mp3" length="7262608" type="audio/mpeg"/>
+    <itunes:duration>00:15:08</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
     <title>1411 — Red Harlaw: The Lord of the Isles Marches East</title>
     <link>https://CptLandon78.github.io/daily-history-podcast/</link>
