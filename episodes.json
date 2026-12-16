@@ -245,5 +245,24 @@
       "Italy",
       "Ireland"
     ]
+  },
+  {
+    "slug": "1413",
+    "year": 1413,
+    "title": "1413 — The Jerusalem Chamber: A King Dies and a King Is Made",
+    "summary": "Henry IV dies in the Jerusalem Chamber and Henry V is crowned in a snowstorm, while Paris falls to the Cabochiens, Oldcastle escapes the Tower, Horodlo binds Poland and Lithuania, and Mehmed I reunites the Ottomans.",
+    "pub_date": "2026-12-15T18:34:45-07:00",
+    "bytes": 6801425,
+    "duration_sec": 850.13,
+    "guid": "daily-history-1413",
+    "covers": [
+      "England",
+      "France",
+      "Scotland",
+      "Ireland",
+      "Italy",
+      "Poland & Lithuania",
+      "Byzantium & the Ottomans"
+    ]
   }
 ]

@@ -6,7 +6,7 @@
   <description>Daily chronological stories through European and North American history, one year at a time.</description>
   <language>en-us</language>
   <atom:link href="https://CptLandon78.github.io/daily-history-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 14 Dec 2026 18:35:32 -0700</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 18:34:45 -0700</lastBuildDate>
   <itunes:author>Landon</itunes:author>
   <itunes:summary>Daily chronological stories through European and North American history, one year at a time.</itunes:summary>
   <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,22 @@
   <image><url>https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg</url><title>Daily History: 1400–1815</title><link>https://CptLandon78.github.io/daily-history-podcast/</link></image>
   <itunes:category text="History"/>
   <itunes:owner><itunes:name>Landon</itunes:name></itunes:owner>
+  <item>
+    <title>1413 — The Jerusalem Chamber: A King Dies and a King Is Made</title>
+    <link>https://CptLandon78.github.io/daily-history-podcast/</link>
+    <guid isPermaLink="false">daily-history-1413</guid>
+    <pubDate>Tue, 15 Dec 2026 18:34:45 -0700</pubDate>
+    <description><![CDATA[<p>Covers: England, France, Scotland, Ireland, Italy, Poland &amp; Lithuania, Byzantium &amp; the Ottomans.</p><p>Henry IV dies in the Jerusalem Chamber and Henry V is crowned in a snowstorm, while Paris falls to the Cabochiens, Oldcastle escapes the Tower, Horodlo binds Poland and Lithuania, and Mehmed I reunites the Ottomans.</p>]]></description>
+    <itunes:summary>Covers: England, France, Scotland, Ireland, Italy, Poland &amp; Lithuania, Byzantium &amp; the Ottomans.
+
+Henry IV dies in the Jerusalem Chamber and Henry V is crowned in a snowstorm, while Paris falls to the Cabochiens, Oldcastle escapes the Tower, Horodlo binds Poland and Lithuania, and Mehmed I reunites the Ottomans.</itunes:summary>
+    <itunes:subtitle>Covers: England, France, Scotland, Ireland, Italy, Poland &amp; Lithuania, Byzantium &amp; the Ottomans.</itunes:subtitle>
+    <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1413.mp3" length="6801425" type="audio/mpeg"/>
+    <itunes:duration>00:14:10</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
     <title>1412 — The Treaty of Bourges: England Takes Sides in France</title>
     <link>https://CptLandon78.github.io/daily-history-podcast/</link>
