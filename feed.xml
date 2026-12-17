@@ -6,7 +6,7 @@
   <description>Daily chronological stories through European and North American history, one year at a time.</description>
   <language>en-us</language>
   <atom:link href="https://CptLandon78.github.io/daily-history-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 15 Dec 2026 18:34:45 -0700</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 18:26:46 -0700</lastBuildDate>
   <itunes:author>Landon</itunes:author>
   <itunes:summary>Daily chronological stories through European and North American history, one year at a time.</itunes:summary>
   <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,22 @@
   <image><url>https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg</url><title>Daily History: 1400–1815</title><link>https://CptLandon78.github.io/daily-history-podcast/</link></image>
   <itunes:category text="History"/>
   <itunes:owner><itunes:name>Landon</itunes:name></itunes:owner>
+  <item>
+    <title>1414 — St Giles' Fields: The Lollard Rising and the Road to War</title>
+    <link>https://CptLandon78.github.io/daily-history-podcast/</link>
+    <guid isPermaLink="false">daily-history-1414</guid>
+    <pubDate>Wed, 16 Dec 2026 18:26:46 -0700</pubDate>
+    <description><![CDATA[<p>Covers: England, France, Germany, Ireland, Prussia, Poland &amp; Lithuania, Italy.</p><p>Henry V crushes Oldcastle's Lollard rising and presses his claim on France, while Armagnacs sack Soissons, the Hunger War burns Prussia, and the Council of Constance opens and jails Jan Hus.</p>]]></description>
+    <itunes:summary>Covers: England, France, Germany, Ireland, Prussia, Poland &amp; Lithuania, Italy.
+
+Henry V crushes Oldcastle's Lollard rising and presses his claim on France, while Armagnacs sack Soissons, the Hunger War burns Prussia, and the Council of Constance opens and jails Jan Hus.</itunes:summary>
+    <itunes:subtitle>Covers: England, France, Germany, Ireland, Prussia, Poland &amp; Lithuania, Italy.</itunes:subtitle>
+    <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1414.mp3" length="6825044" type="audio/mpeg"/>
+    <itunes:duration>00:14:13</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
     <title>1413 — The Jerusalem Chamber: A King Dies and a King Is Made</title>
     <link>https://CptLandon78.github.io/daily-history-podcast/</link>

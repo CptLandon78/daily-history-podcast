@@ -264,5 +264,24 @@
       "Poland & Lithuania",
       "Byzantium & the Ottomans"
     ]
+  },
+  {
+    "slug": "1414",
+    "year": 1414,
+    "title": "1414 — St Giles' Fields: The Lollard Rising and the Road to War",
+    "summary": "Henry V crushes Oldcastle's Lollard rising and presses his claim on France, while Armagnacs sack Soissons, the Hunger War burns Prussia, and the Council of Constance opens and jails Jan Hus.",
+    "pub_date": "2026-12-16T18:26:46-07:00",
+    "bytes": 6825044,
+    "duration_sec": 853.08,
+    "guid": "daily-history-1414",
+    "covers": [
+      "England",
+      "France",
+      "Germany",
+      "Ireland",
+      "Prussia",
+      "Poland & Lithuania",
+      "Italy"
+    ]
   }
 ]
