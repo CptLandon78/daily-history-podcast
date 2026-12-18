@@ -6,7 +6,7 @@
   <description>Daily chronological stories through European and North American history, one year at a time.</description>
   <language>en-us</language>
   <atom:link href="https://CptLandon78.github.io/daily-history-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 16 Dec 2026 18:26:46 -0700</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 18:33:40 -0700</lastBuildDate>
   <itunes:author>Landon</itunes:author>
   <itunes:summary>Daily chronological stories through European and North American history, one year at a time.</itunes:summary>
   <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,22 @@
   <image><url>https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg</url><title>Daily History: 1400–1815</title><link>https://CptLandon78.github.io/daily-history-podcast/</link></image>
   <itunes:category text="History"/>
   <itunes:owner><itunes:name>Landon</itunes:name></itunes:owner>
+  <item>
+    <title>1415 — St Crispin's Day: Southampton, Harfleur, and Agincourt</title>
+    <link>https://CptLandon78.github.io/daily-history-podcast/</link>
+    <guid isPermaLink="false">daily-history-1415</guid>
+    <pubDate>Thu, 17 Dec 2026 18:33:40 -0700</pubDate>
+    <description><![CDATA[<p>Covers: England, France, Wales, Ireland, Scotland.</p><p>Henry V crushes the Southampton Plot, takes Harfleur, and shatters the French chivalry in the mud of Agincourt, while Wales loses Glyndŵr, Talbot campaigns in Ireland, and Scotland raids the northern border.</p>]]></description>
+    <itunes:summary>Covers: England, France, Wales, Ireland, Scotland.
+
+Henry V crushes the Southampton Plot, takes Harfleur, and shatters the French chivalry in the mud of Agincourt, while Wales loses Glyndŵr, Talbot campaigns in Ireland, and Scotland raids the northern border.</itunes:summary>
+    <itunes:subtitle>Covers: England, France, Wales, Ireland, Scotland.</itunes:subtitle>
+    <enclosure url="https://CptLandon78.github.io/daily-history-podcast/episodes/1415.mp3" length="6892626" type="audio/mpeg"/>
+    <itunes:duration>00:14:22</itunes:duration>
+    <itunes:image href="https://CptLandon78.github.io/daily-history-podcast/cover-v2.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
     <title>1414 — St Giles' Fields: The Lollard Rising and the Road to War</title>
     <link>https://CptLandon78.github.io/daily-history-podcast/</link>

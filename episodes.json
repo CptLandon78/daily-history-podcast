@@ -283,5 +283,22 @@
       "Poland & Lithuania",
       "Italy"
     ]
+  },
+  {
+    "slug": "1415",
+    "year": 1415,
+    "title": "1415 — St Crispin's Day: Southampton, Harfleur, and Agincourt",
+    "summary": "Henry V crushes the Southampton Plot, takes Harfleur, and shatters the French chivalry in the mud of Agincourt, while Wales loses Glyndŵr, Talbot campaigns in Ireland, and Scotland raids the northern border.",
+    "pub_date": "2026-12-17T18:33:40-07:00",
+    "bytes": 6892626,
+    "duration_sec": 861.53,
+    "guid": "daily-history-1415",
+    "covers": [
+      "England",
+      "France",
+      "Wales",
+      "Ireland",
+      "Scotland"
+    ]
   }
 ]
