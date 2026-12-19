@@ -300,5 +300,24 @@
       "Ireland",
       "Scotland"
     ]
+  },
+  {
+    "slug": "1415-part2",
+    "year": 1415,
+    "title": "1415 — Constance and Ceuta: Heresy, Empire, and the Gate to Africa",
+    "summary": "Part 2 of 1415: At the Council of Constance a pope flees, Jan Hus burns, and the Hohenzollerns win Brandenburg, while Portugal storms Ceuta to open the Age of Discovery.",
+    "pub_date": "2026-12-18T18:37:35-07:00",
+    "bytes": 7397591,
+    "duration_sec": 924.65,
+    "guid": "daily-history-1415-part2",
+    "covers": [
+      "Germany",
+      "Italy",
+      "Bohemia",
+      "Spain & Portugal",
+      "North Africa",
+      "Poland & Lithuania",
+      "Byzantium & the Ottomans"
+    ]
   }
 ]
